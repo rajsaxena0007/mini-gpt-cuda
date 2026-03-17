@@ -1,0 +1,25 @@
+# Model weights (too large for GitHub)
+mygpt.pt
+*.pt
+*.pth
+
+# Training data
+mydata.txt
+
+# Python virtual environment
+env/
+venv/
+__pycache__/
+*.pyc
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+
+# Windows
+Thumbs.db
+Desktop.ini
+```
+
+---
